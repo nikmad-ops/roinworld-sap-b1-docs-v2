@@ -19,6 +19,7 @@
   * [Выверка | Reconciliation](03-Finance/03-Выверка-Reconciliation.md)
   * [Подотчётные лица | Accountable persons](03-Finance/05-Подотчётные-лице-Accountable-persons.md)
   * [Специальные счета ГК](03-Finance/07-Специальные-счета-Special-GL-Accounts.md)
+  * [Кост-Центры и аналитика](01-General/07-Использование-Кост-центр-Cost-Center-Concept.md)
   * [Платежи | Payments](03-Finance/04-Платежи-Payments/README.md)
     * [Исходящий платеж | Outgoing Payment](03-Finance/04-Платежи-Payments/01-Исходящий-платеж-Outgoing-Payment.md)
     * [Входящий платёж | Incoming Payment](03-Finance/04-Платежи-Payments/02-Входящий-платёж-Incoming-Payment.md)
